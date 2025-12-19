@@ -5,7 +5,12 @@ import os
 from datetime import datetime
 
 # Database configuration
+# Railway provides DATABASE_URL, default to MySQL for local development
 DATABASE_URL = os.getenv("DATABASE_URL", "mysql+pymysql://root:toor@localhost/birthday_game")
+
+# Handle Railway's MySQL URL format (ensure pymysql driver is used)
+if DATABASE_URL.startswith("mysql://") and "pymysql" not in DATABASE_URL:
+    DATABASE_URL = DATABASE_URL.replace("mysql://", "mysql+pymysql://", 1)
 
 # SQLAlchemy setup
 engine = create_engine(DATABASE_URL)
