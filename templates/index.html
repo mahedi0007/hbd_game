@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catch The Wishes 🎂</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+</head>
+<body>
+
+<!-- NAME SCREEN -->
+<div class="screen" id="nameScreen">
+  <h1>🎉 Catch The Wishes 🎉</h1>
+  <p>Enter your name to play</p>
+  <input type="text" id="playerName" placeholder="Your Name">
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div class="screen hidden" id="gameScreen">
+  <h2>Hello, <span id="playerDisplay"></span> 👋</h2>
+  <div class="score-board">
+    Score: <span id="score">0</span> | Time: <span id="time">30</span>s
+  </div>
+
+  <div class="game-area" id="gameArea">
+    <div class="basket" id="basket">🧺</div>
+  </div>
+</div>
+
+<!-- GAME OVER -->
+<div class="screen hidden" id="gameOverScreen">
+  <h2>🎂 Thank You! 🎂</h2>
+  <p><strong><span id="finalName"></span></strong>, you caught</p>
+  <h1><span id="finalScore"></span> wishes ❤️</h1>
+
+  <h3>🏆 Leaderboard</h3>
+  <ul id="leaderboard"></ul>
+
+  <button onclick="location.reload()">Play Again</button>
+</div>
+
+<script src="{{ url_for('static', path='script.js') }}"></script>
+</body>
+</html>

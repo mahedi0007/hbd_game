@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #2e8b57, #020617);
+  color: white;
+  text-align: center;
+}
+
+.screen {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  padding: 12px;
+  width: 80%;
+  max-width: 300px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+}
+
+button {
+  background: #22c55e;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.score-board {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.game-area {
+  position: relative;
+  background: #fff;
+  height: 60vh;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.basket {
+  position: absolute;
+  bottom: 10px;
+  font-size: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.wish {
+  position: absolute;
+  font-size: 28px;
+  top: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #16a34a;
+  margin: 6px auto;
+  padding: 8px;
+  border-radius: 6px;
+  max-width: 300px;
+}
