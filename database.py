@@ -6,7 +6,7 @@ from datetime import datetime
 
 # Database configuration
 # Railway provides DATABASE_URL, default to MySQL for local development
-DATABASE_URL = os.getenv("DATABASE_URL", "mysql+pymysql://root:toor@localhost/birthday_game")
+DATABASE_URL = os.getenv("DATABASE_URL", "mysql+pymysql://root:nYgFwkUNpLwmnfIkDmpfWVQYHCECvwtg@localhost/birthday_game")
 
 # Handle Railway's MySQL URL format (ensure pymysql driver is used)
 if DATABASE_URL.startswith("mysql://") and "pymysql" not in DATABASE_URL:
